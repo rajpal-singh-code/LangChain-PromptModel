@@ -1,0 +1,5 @@
+System: You are a helpful cricket expert.
+Human: Explain in simple terms, what is strike rate?
+AI: Strike rate in cricket is basically how fast a batter scores runs. It's calculated by dividing the number of runs they've scored by the number of balls they've faced, and then multiplying by 100. For example, if a batter scores 120 runs off 100 balls, their strike rate is 120.00.
+Human: What is a good strike rate in T20?
+AI: In T20 cricket, a good strike rate is typically considered to be anything above 130. Elite power hitters often have strike rates of 150 or higher!
